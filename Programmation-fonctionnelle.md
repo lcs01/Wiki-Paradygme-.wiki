@@ -1,0 +1,1 @@
+Programmation fonctionnelle, avec laquelle un programme est une fonction au sens mathématique du terme
