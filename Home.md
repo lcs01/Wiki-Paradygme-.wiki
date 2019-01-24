@@ -1,2 +1,4 @@
 Welcome to the WikiProgrammationOrienteeObjet wiki!
 
+
+Un paradigme de programmation est une façon d'approcher la programmation informatique et de traiter les solutions aux problèmes et leur formulation dans un langage de programmation approprié. Il s'oppose à la méthodologie, qui est une manière d'organiser la solution des problèmes spécifiques du génie logiciel.
